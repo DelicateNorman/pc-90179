@@ -1,0 +1,10 @@
+'Threshold.grouped_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Threshold.gain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+All checks passed!
+30 subset decompositions / GHZ tests: below, at and above the threshold.
+342 Werner parameter tests and 54 direct two-factor output tests passed.
+1:import Mathlib.Analysis.Matrix.Order
+2:import Mathlib.Tactic
+409:#print axioms Threshold.grouped_certificate
+410:#print axioms Threshold.gain_iff
